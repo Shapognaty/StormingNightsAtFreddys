@@ -1,0 +1,110 @@
+*{
+    flex:1;
+    font-weight: bolder;
+font-size: 20px;
+font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+body{
+    max-width: 1dvh;
+    max-height: 1dvh;
+    background-color: rgb(46, 46, 46);
+}
+.floating{
+    position:fixed;
+    flex-wrap: wrap;
+}
+
+#btnCam{
+    width: 60%;
+}
+#camera{
+    display: flex;
+    font-variant-numeric: tabular-nums;
+    flex-wrap: wrap;
+    text-align: center;
+    font-weight: bolder;
+}
+#powerDisplay{
+    max-width:35%;
+}
+
+#btnDoor{
+    height: 50px;
+    width: 50px;
+    background-color: rgb(83, 83, 83);
+    margin-top:300px;
+    margin-left: 40px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+#fuseBtn{
+    width: 50px;
+    margin-top: 5px;
+    margin-left: 40px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+#doorControls{
+    width: 50px;
+
+}
+#btnNose{
+    width: 10px;
+    height: 10px;
+    margin-top: 160px;
+    margin-left: 49.5%;
+}
+#Starter{
+    width: 20%;
+    height: 30px;
+    margin-left: 40%;
+    margin-top: 120px;
+    margin-right: 40%;
+}
+
+#animatronics{
+    display: block;
+    position: fixed;
+    background-color: rgba(28, 66, 28, 0.7);
+    width: 51%;
+    font-weight: bolder;
+    text-align: left;
+    margin-top: 200px;
+    margin-left: 24%;
+    padding: 10px;
+    text-shadow:-1px -1px 0 white,1px -1px 0 white,-1px  1px 0 white,1px  1px 0 white; 
+
+}
+#warn{
+    display: block;
+    position: fixed;
+    background-color: rgba(28, 66, 28);
+    width: 50%;
+    font-weight: bolder;
+    font-size: small;
+    text-align: left;
+    margin-top: 200px;
+    margin-left: 24%;
+    padding:  20px;
+
+}
+#warn li ,#warn p{
+    font-size: 15px;
+}
+#camAndDoor{
+    flex:0;
+    height: 30px;
+    text-align: center;
+    display:flex;
+    margin-bottom: 10px;
+}
+.p2{
+    max-width: 50%;
+    margin: 0;
+    padding: 10px;
+}
+img{
+    position: absolute;
+    width: 100%;
+}
